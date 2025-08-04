@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+   <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Página - Módulo I - Primeiros Passos com HTML</title>
+   </head>
+
+   <style>
+      body {
+         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif, sans-serif;
+         line-height: 1.6rem;
+      }
+
+      main h2 {
+         margin-top: 48px;
+      }
+
+      code {
+         margin: 0 4px;
+         padding: 4px;
+         border: solid 1px #d3d3d3;
+         background-color: #e4e4e4;
+         border-radius: 4px;
+      }
+
+      a:visited {
+         color: blue;
+      }
+   </style>
+
+   <body>
+
+      <header>
+         <h1 id="inicio">Módulo 1 - Primeiros Passos com HTML</h1>
+         <hr />
+         <h2>Índice</h2>
+         <nav>
+            <ul>
+               <li><a href="#tabelas"><i>Tabelas</i>, o que são?</a></li>
+               <li><a href="#table">Tag <i><<span>table</span>> para que serve?</i></forma></li>
+               <li><a href="#trtd">Formulando uma tabela: linhas, colunas e células.</a></li>
+               <li><a href="#style">Formatando e estilizando de tabelas</a></li>
+               <li><a href="#referencias">Links de referências</a></li>
+            </ul>
+         </nav>
+         <hr />
+      </header>
+      <main>
+         <h2 id="tabelas"><i>Tabelas</i>, o que são?</h2>
+         <p>A tabela é uma <strong>forma de armazenar e estruturar elementos</strong> para uma base de dados, estruturado em linhas e colunas. Comumente em sua criação colocamos <i>"título"</i> para estas linhas e colunas, identificando o assunto e permitindo saber qual o dado pode ser encontrado de ambas.<p>
+         <p>Um dos casos mais comum é sua utilização em <strong>relatórios financeiros e atas organizacionais</strong>, sendo o software mais comum para criação de tabelas atualmente no mercado, o <strong>Microsoft Excel</strong>, apesar de que com sua introdução da colaboração simultânea e disponibilização gratuita, o <strong>Google Sheets</strong>, vem crescendo sua utilização.</p>
+         <a href="#inicio"><small>Voltar para o topo</small></a>
+
+         <h2 id="table">Como por uma <i>tabela</i> dentro de uma página HTML</h2>
+         <p>Para isto precisamos entender de ínicio a estruturação de uma tabela e como ela é declarada no corpo de uma página HTML.</p>
+         <p>Precisamos apenas de uma tag para inserir-mos uma tabela, porém sua utilização seria vazia. Junto a essa tag <i>"pai"</i> temos que declarar outras três tags muito importantes: <code><<span>tr</span>></code> e <code><<span>th, td</span>></code>.</p>
+         <a href="#inicio"><small>Voltar para o ínicio</small></a>  
+
+         <h2 id="trtd">Formulando uma tabela: linhas, colunas e células.</h2>
+         <p>Começando pela tag <code><<span>tr</span>></code> ao qual se refere a linhas de uma tabela. Elas são a base para formação da estrutura da tabela, sem linhas não é permitido colocar colunas, logo a estruturação básica de uma tabela seria: <code><<span>table</span>></code> > <code><<span>tr</span>></code> > <code><<span>th, td</span>></code>.</p>
+         <a href="#inicio"><small>Voltar para o topo</small></a>
+
+         <h2 id="style">Formatando e estilizando de tabelas</h2>
+         <p>Você pode formatar e estilizar suas tabelas de formas diferentes. Alguns dos atributos que podem formatação são: <code><<span>cellspacing=""</span>></code><code><<span>cellpadding=""</span>></code> neles vocês altera respectivamente o espaçamento das células e o espaçamento do conteúdo para a borda da células.</p>
+         <p>Para estilizar uma tabela visualmente já podemos usar outros comandos como: <code><<span>background-color=""</span>></code><code><<span>border=""</span>></code></p>
+         <p></p>
+         <a href="#inicio"><small>Voltar para o topo</small></a>
+      </main>
+      <br>
+      <footer>
+         <h2 id="referencias">Links de referências</h2>
+         <ul>
+            <li><a href="https://dio.me" target="_blank">Dio.me</a></li>
+            <li><a href="https://w3schools.com" target="_blank">W3Schools</a></li>
+            <li><a href="https://https://developer.mozilla.org/pt-BR/" target="_blank">Mozilla Development Guide</a></li>
+            <li><a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/pt-BR" target="_blank">W3C World Acessibility Initiative</a></li>
+         </ul>
+         <span>Create by <a href="https://github.com/gabrielbasto">Gabu</a>👾</span>
+      </footer>
+   </body>
+</html>
